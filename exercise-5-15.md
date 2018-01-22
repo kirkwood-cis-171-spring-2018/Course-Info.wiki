@@ -1,3 +1,4 @@
+```
 # Programming Exercise 5-15
 #
 # Program to find the average of five scores and output the scores and average with letter grade equivalents.
@@ -86,3 +87,4 @@ def determine_grade(score):
         return "F"
 
 main()
+```
