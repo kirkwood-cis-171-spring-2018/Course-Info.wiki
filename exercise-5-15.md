@@ -1,3 +1,9 @@
+Convert this program multiple times with 3 variations.
+
+1. As it is written with 5 score variables
+2. Instead of score variables use an `Array`
+3. Instead of an `Array` use an `ArrayLists`
+
 ```
 # Programming Exercise 5-15
 #
