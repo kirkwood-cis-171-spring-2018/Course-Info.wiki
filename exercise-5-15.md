@@ -38,13 +38,6 @@ def main():
     print_row(5, score5, determine_grade(score5))
     # display a line of underscores under this header
     print_footer(avg, determine_grade(avg))
-    # print data for all five scores, using the score,
-    # with the result of a function to determine letter grade
-
-    # display a line of underscores under this table of data
-
-    # display the average and the letter grade for the average
-
 
 def prompt_for_score():
     return float(input("Please enter score: "))
@@ -62,19 +55,6 @@ def print_row(num,score,letter_grade):
 def print_footer(average_score,letter_grade):
     print("--------------------------------------")
     print("Average score:\t", average_score, "\t\t", letter_grade)
-
-# Define a function to return the average of 5 grades.
-# This function accepts five values as parameters,
-# computes the average,
-# and returns the average.
-
-    # define a local float variable to hold the average
-    
-    # calculate the average
-    
-    # return the average
-
-
 
 # Define a function to return a numeric grade from a number.
 # This function accepts a grade as a parameter,
