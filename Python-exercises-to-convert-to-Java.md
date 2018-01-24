@@ -1,3 +1,7 @@
 - [Exercise 2-1](exercise-2-1)
 - [Exercise 5-15](exercise-5-15)
 - [Exercise 7-3](exercise-7-3)
+- Geometry - Homework
+  - https://github.com/chrisortman/exercises/blob/master/chapter-5.2/geometry/geometry.py
+  - https://github.com/chrisortman/exercises/blob/master/chapter-5.2/geometry/circle.py  
+  - https://github.com/chrisortman/exercises/blob/master/chapter-5.2/geometry/rectangle.py
