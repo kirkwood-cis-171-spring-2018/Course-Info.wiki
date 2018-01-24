@@ -11,3 +11,4 @@
 # Links
 
 - [Grading System](grading-system)
+- [Python exercises to convert to java](python-exercises-to-convert-to-java)
