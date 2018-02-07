@@ -3,8 +3,8 @@
 *Please make sure to do your work on a different branch than master (instructions below)*
 
 - Assignment 1 https://classroom.github.com/a/z_xmCoNv
-- Assignment 2 https://classroom.github.com/a/BF6eVaAM
-- Assignment 3 https://classroom.github.com/a/NqbisDMv
+- Assignment 2 (2/26) https://classroom.github.com/a/BF6eVaAM
+- Assignment 3 (3/30) https://classroom.github.com/a/NqbisDMv
 
 After you have accepted the assignment and cloned it you should:
 ```
