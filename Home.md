@@ -1,6 +1,17 @@
 # Assignments
 
+*Please make sure to do your work on a different branch than master (instructions below)*
+
 - Assignment 1 https://classroom.github.com/a/z_xmCoNv
+- Assignment 2 https://classroom.github.com/a/BF6eVaAM
+- Assignment 3 https://classroom.github.com/a/NqbisDMv
+
+After you have accepted the assignment and cloned it you should:
+```
+git checkout -b yourname-submission
+```
+
+This will make a new branch and switch you to that branch for when you commit and push.
 
 # Software
 
