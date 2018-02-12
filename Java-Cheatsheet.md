@@ -3,7 +3,7 @@
         *  Variable Declaration
         */
         // Declare a variable using <type> <name>
-        int fooInt;
+        int fooInt = 10;
 
         // \n is an escaped character that starts a new line
         String barString = "Printing on a new line?\nNo Problem!";
