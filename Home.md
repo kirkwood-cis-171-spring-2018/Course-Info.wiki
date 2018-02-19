@@ -14,7 +14,10 @@ git checkout -b yourname-submission
 
 This will make a new branch and switch you to that branch for when you commit and push.
 
-**Temporary work around Link https://github.com/kirkwood-cis-171-master **
+**If accepting the assignment gives you an error in github classroom**
+
+Go to https://github.com/kirkwood-cis-171-master and fork the repository to your personal github
+
 # Software
 
 - [Intelli-J](http://www.jetbrains.com/idea/?fromMenu#chooseYourEdition)
