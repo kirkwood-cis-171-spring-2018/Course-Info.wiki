@@ -8,6 +8,7 @@
 
 - [Code - Petzold](https://www.amazon.com/Code-Language-Computer-Hardware-Software/dp/0735611319): Book about how we get from a single transistor to the computers we use today
 - [4 Hour Chef - Ferris](https://www.amazon.com/4-Hour-Chef-Cooking-Learning-Anything/dp/0547884591): Book about learning how to learn
+- [Mythical Man Month](https://www.amazon.com/Mythical-Man-Month-Software-Engineering-Anniversary/dp/0201835959)
 - [Additional Recommendations](https://fivebooks.com/best-books/programming-computer-science-ana-bell/)
 
 # Links Copied out of Talon
