@@ -10,6 +10,7 @@
 - [4 Hour Chef - Ferris](https://www.amazon.com/4-Hour-Chef-Cooking-Learning-Anything/dp/0547884591): Book about learning how to learn
 - [Mythical Man Month](https://www.amazon.com/Mythical-Man-Month-Software-Engineering-Anniversary/dp/0201835959)
 - [Additional Recommendations](https://fivebooks.com/best-books/programming-computer-science-ana-bell/)
+- [Growing a Language](https://www.youtube.com/watch?v=_ahvzDzKdB0)
 
 # Links Copied out of Talon
 
