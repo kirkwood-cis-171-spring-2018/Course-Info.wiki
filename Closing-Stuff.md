@@ -17,6 +17,7 @@
 - [IDEA Instructions](https://idea-instructions.com/)
 - [AI Gaming](https://www.aigaming.com/)
 - [System Comics - Julia Evans (B0rk)](https://twitter.com/b0rk?lang=en)
+- [Rich Hickey Talks](https://www.youtube.com/results?search_query=Rich+Hickey)
 
 # Security
 
