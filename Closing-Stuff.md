@@ -29,6 +29,7 @@ Follow on Twitter: [Troy Hunt](https://twitter.com/troyhunt), [Mikko Hypponen](h
 
 - [Code Newbie](https://www.codenewbie.org)
 - [Khan Academy](https://www.khanacademy.org)
+- Programming Hashtag on Instagram
 
 But most importantly, **do something**. Solve your own problem, scratch your own itch. Then learn whatever the next thing is that you need to make that _thing_ happen. There will always be more to learn (unless you choose to be an [expert beginner](https://daedtech.com/how-developers-stop-learning-rise-of-the-expert-beginner/)) and the more you do it the better you will be at it.
 
