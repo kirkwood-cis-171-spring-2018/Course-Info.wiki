@@ -11,6 +11,8 @@
 - [Mythical Man Month](https://www.amazon.com/Mythical-Man-Month-Software-Engineering-Anniversary/dp/0201835959)
 - [Additional Recommendations](https://fivebooks.com/best-books/programming-computer-science-ana-bell/)
 - [Growing a Language](https://www.youtube.com/watch?v=_ahvzDzKdB0)
+- [Learn C the Hard Way](https://learncodethehardway.org/c/)
+- [The Imposters Handbook](https://bigmachine.io/products/the-imposters-handbook)
 
 # Links Copied out of Talon
 
